@@ -1,4 +1,4 @@
-# cli2deo
+# cli OOP1 Project
 
 A command-line interpreter written in C++ that mimics Unix/Linux shell functionality.
 
