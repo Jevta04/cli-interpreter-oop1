@@ -1,0 +1,17 @@
+# Visual Studio
+.vs/
+*.user
+
+# Build output
+x64/
+Win32/
+Debug/
+Release/
+
+# Compiled artifacts
+*.obj
+*.ilk
+*.pdb
+*.exe
+*.tlog
+*.log
